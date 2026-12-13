@@ -1,21 +1,38 @@
 
 import Image from "next/image";
+import Link from "next/link";
+
 const projects = [
   {
     number: "01",
-    category: "Software Engineering",
+    category: "Full-Stack Software Engineering",
     title: "Budget Buddy",
     description:
-      "A budgeting application used to develop practical full-stack engineering skills and implement an automated software delivery workflow.",
-    technologies: ["Application Development", "GitHub Actions", "CI"],
+      "A full-stack budgeting application built with Next.js, Express.js and SQLite, with Docker-based deployment to AWS EC2 and GitHub Actions validation.",
+    technologies: [
+      "Next.js",
+      "Express.js",
+      "SQLite",
+      "Docker Compose",
+      "GitHub Actions",
+      "AWS EC2",
+    ],
   },
   {
     number: "02",
-    category: "DevOps & Cloud Engineering",
-    title: "Cloud Native Notes",
+    category: "Cloud-Native & DevOps",
+    title: "Hands-On Cloud-Native DevOps",
     description:
-      "A hands-on cloud-native project exploring containerisation, Kubernetes deployments, configuration, secrets, networking and observability.",
-    technologies: ["Docker", "Kubernetes", "Helm", "Prometheus", "Grafana"],
+      "A hands-on platform and operations project using Budget Buddy as a workload to practise Kubernetes, Helm, GitOps automation, monitoring and logging.",
+    technologies: [
+      "Docker",
+      "Kubernetes",
+      "Kind",
+      "Helm",
+      "Argo CD",
+      "Prometheus",
+      "Grafana",
+    ],
   },
 ];
 
@@ -137,14 +154,20 @@ export default function Home() {
             ))}
           </div>
 
-          <a
-            className="text-link"
-            href="https://github.com/jacksonitoro"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Explore my GitHub profile ↗
-          </a>
+          <div className="project-actions">
+            <Link className="text-link" href="/projects">
+              Explore project details ↗
+            </Link>
+
+            <a
+              className="text-link"
+              href="https://github.com/jacksonitoro"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Explore my GitHub profile ↗
+            </a>
+          </div>
         </section>
 
         <section className="section section-muted" id="focus">

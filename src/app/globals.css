@@ -522,78 +522,15 @@ a:focus-visible {
   }
 }
 
-
-
-/* Hero layout with professional portrait */
-
-.hero-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 320px);
-  align-items: center;
-  gap: clamp(32px, 6vw, 80px);
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 30px;
 }
 
-.hero-copy {
-  min-width: 0;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 5vw, 64px);
-  line-height: 1.12;
-  letter-spacing: -2.7px;
-}
-
-.hero-portrait {
-  width: 100%;
-  max-width: 320px;
-  justify-self: end;
-}
-
-.hero-portrait img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--line);
-}
-
-/* Mobile portrait layout */
-
-@media (max-width: 760px) {
-  .hero-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-portrait {
-    width: min(72%, 280px);
-    justify-self: start;
-    margin-top: 40px;
-  }
+.project-actions .text-link {
+  margin-top: 0;
 }
 
 
-  .project-grid,
-  .focus-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .about-content {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-
-  .footer-content {
-    flex-direction: column;
-  }
-
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-  }
-}
